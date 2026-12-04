@@ -380,6 +380,7 @@ Each entry ends with a kind badge: ![tool: MIT](https://img.shields.io/badge/too
 - [Anthropic Batch Processing](https://platform.claude.com/docs/en/docs/build-with-claude/batch-processing) - Anthropic documentation on asynchronous batch processing, which trades latency for a lower price.
 - [Anthropic Prompt Caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) - Anthropic documentation on prompt caching, including cache-read and cache-write pricing.
 - [Bessemer AI Pricing Playbook](https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook) - Bessemer playbook on the shift in AI pricing from per-seat to usage and outcome-based models.
+- [ByteCosts](https://bytecosts.com/data/) - Static pricing index of LLM token rates and cloud GPU rentals with free JSON and CSV exports, where each row links a first-party provider source and a last-checked date. ![data](https://img.shields.io/badge/data-555?style=flat-square)
 - [ChatGPT Credit Rate Card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-business-enterpriseedu-credit-based-pricing) - OpenAI help article with the credit-based rate card for ChatGPT Business, Enterprise, and Edu workspaces.
 - [ChatGPT Pricing](https://learn.chatgpt.com/docs/pricing) - OpenAI pricing page for ChatGPT subscription tiers and Codex bundling.
 - [Claude Fable 5.1 and Mythos 5.1](https://www.anthropic.com/claude-fable-and-mythos-5-1) - Anthropic announcement with the rate card for Claude Fable 5.1 and Mythos 5.1.
